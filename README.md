@@ -18,4 +18,4 @@ A desktop GUI calculator built with Python and **Tkinter** for basic arithmetic.
 ## 🚀 How to Run
 ```bash
 python calculator.py
-```![Uploading 249053cb-0ee1-456b-95a6-eeb7284a0182.webp…]()
+```
